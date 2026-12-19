@@ -40,7 +40,8 @@
 							<div class="thumbslide__nav-wrapper" aria-hidden="true">
 								<nav class="thumbslide__nav">
 									<ol
-										class="thumbslide__nav-list"><!-- this content will be created using JavaScript -->
+										class="thumbslide__nav-list"
+									><!-- this content will be created using JavaScript -->
 									</ol>
 								</nav>
 							</div>
@@ -57,7 +58,7 @@
 									</li>
 
 									<li class="breadcrumbs__item">
-										<a href="{{ path('product_category', {'slug' : product.category.slug}) }}" class="color-inherit">{{ product.category.name }}</a>
+										<a href="{{ path('product_category', {'slug': product.category.slug}) }}" class="color-inherit">{{ product.category.name }}</a>
 										<span class="color-contrast-low margin-left-xxs" aria-hidden="true">/</span>
 									</li>
 
@@ -68,7 +69,7 @@
 
 						<div class="text-component v-space-xs margin-bottom-md">
 							<h1 class="text-uppercase">{{ product.name }}</h1>
-							<p class="color-contrast-medium">{{ product.details | nl2br }}</p>
+							<p class="color-contrast-medium">{{ product.details|nl2br }}</p>
 						</div>
 
 						<div class="tabs text-sm js-tabs">
@@ -112,7 +113,7 @@
 							<div class="js-tabs__panels">
 								<section id="proTabPanelSizing" class="padding-top-sm js-tabs__panel">
 									<div class="text-component color-contrast-medium margin-bottom-sm">
-										<p>{{ product.size | nl2br }}
+										<p>{{ product.size|nl2br }}
 									</div>
 								</section>
 								<section id="proTabPanelDetails" class="padding-top-sm js-tabs__panel">
